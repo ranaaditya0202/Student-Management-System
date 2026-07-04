@@ -50,6 +50,19 @@ Student-Management-System/
 python main.py
 ```
 
+
+
+## Version History
+
+### v1.0
+- OOP implementation
+- List based storage
+
+### v2.0
+- SQLite database
+- SQL CRUD operations
+- Reports system
+
 ## Author
 
 Aditya Rana
