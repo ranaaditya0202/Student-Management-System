@@ -1,4 +1,7 @@
 from student_management import StudentManagementSystem
+from database import create_database
+
+create_database()
 
 sms = StudentManagementSystem()
 
@@ -11,9 +14,10 @@ while True:
     print("4. Update Marks")
     print("5. Delete Student")
     print("6. Display Topper")
-    print("7. Exit")
+    print("7. Display Report")
+    print("8. Exit")
 
-    choice = input("Enter your choice (1-7): ")
+    choice = input("Enter your choice (1-8): ")
 
     if choice == '1':
         sms.add_student()
@@ -33,9 +37,10 @@ while True:
     elif choice == '6':
         sms.display_topper()
 
-    elif choice == '7':
-        print("Thank You!")
-        break
+    elif choice == "7":
+        sms.show_report()
 
-    else:
-        print("Invalid choice. Please try again.")
+
+    elif choice == "8":
+        print("Thank you for using Student Management System")
+        break
